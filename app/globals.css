@@ -3,6 +3,10 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --brand-primary: #1d785d;
+  --brand-primary-strong: #17644e;
+  --brand-secondary: #2f6eeb;
+  --brand-secondary-strong: #2458be;
 }
 
 @theme inline {
@@ -29,10 +33,40 @@ body {
   color-scheme: dark;
 }
 
+.theme-dark .hover\:border-indigo-400:hover,
+.theme-light .hover\:border-indigo-400:hover {
+  border-color: var(--brand-primary) !important;
+}
+
+.theme-dark .focus\:border-indigo-400:focus,
+.theme-light .focus\:border-indigo-400:focus {
+  border-color: var(--brand-primary) !important;
+}
+
+.theme-dark .bg-indigo-500\/10,
+.theme-light .bg-indigo-500\/10 {
+  background-color: color-mix(in srgb, var(--brand-primary) 16%, transparent) !important;
+}
+
+.theme-dark .border-indigo-500\/30,
+.theme-light .border-indigo-500\/30 {
+  border-color: color-mix(in srgb, var(--brand-primary) 36%, transparent) !important;
+}
+
+.theme-dark .text-indigo-200,
+.theme-light .text-indigo-200 {
+  color: var(--brand-primary) !important;
+}
+
+.theme-dark .hover\:text-indigo-300:hover,
+.theme-light .hover\:text-indigo-300:hover {
+  color: var(--brand-primary) !important;
+}
+
 .theme-light {
   color-scheme: light;
-  --light-accent: #4f46e5;
-  --light-accent-strong: #4338ca;
+  --light-accent: var(--brand-primary);
+  --light-accent-strong: var(--brand-primary-strong);
   --light-surface-base: #f3f6fb;
   --light-surface-elevated: #ffffff;
   --light-surface-soft: #f8faff;
@@ -103,27 +137,27 @@ body {
 }
 
 .theme-light .text-emerald-300 {
-  color: var(--light-accent) !important;
+  color: var(--brand-primary) !important;
 }
 
 .theme-light .text-amber-300 {
-  color: var(--light-accent) !important;
+  color: var(--brand-secondary) !important;
 }
 
 .theme-light .text-cyan-300 {
-  color: var(--light-accent) !important;
+  color: var(--brand-secondary) !important;
 }
 
 .theme-light .bg-indigo-500\/10 {
-  background-color: rgba(79, 70, 229, 0.12) !important;
+  background-color: color-mix(in srgb, var(--brand-primary) 12%, transparent) !important;
 }
 
 .theme-light .border-indigo-500\/30 {
-  border-color: rgba(79, 70, 229, 0.34) !important;
+  border-color: color-mix(in srgb, var(--brand-primary) 34%, transparent) !important;
 }
 
 .theme-light .text-indigo-200 {
-  color: var(--light-accent-strong) !important;
+  color: var(--brand-primary) !important;
 }
 
 .theme-light .rounded-3xl,
@@ -148,15 +182,15 @@ body {
 
 .theme-light button[class*="bg-zinc-900"],
 .theme-light a[class*="bg-zinc-900"] {
-  background-color: var(--light-accent) !important;
-  border-color: var(--light-accent) !important;
+  background-color: var(--brand-primary) !important;
+  border-color: var(--brand-primary) !important;
   color: #ffffff !important;
 }
 
 .theme-light button[class*="bg-zinc-900"]:hover,
 .theme-light a[class*="bg-zinc-900"]:hover {
-  background-color: var(--light-accent-strong) !important;
-  border-color: var(--light-accent-strong) !important;
+  background-color: var(--brand-primary-strong) !important;
+  border-color: var(--brand-primary-strong) !important;
 }
 
 .theme-light .result-panel {

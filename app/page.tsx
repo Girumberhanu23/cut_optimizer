@@ -74,8 +74,8 @@ export default function Home() {
       <div
         className={`pointer-events-none absolute inset-0 -z-10 ${
           themeMode === "dark"
-            ? "bg-[radial-gradient(circle_at_top_left,theme(colors.indigo.500/20),transparent_40%),radial-gradient(circle_at_bottom_right,theme(colors.cyan.500/15),transparent_42%)]"
-            : "bg-[radial-gradient(circle_at_top_left,rgba(99,102,241,0.28),transparent_50%),radial-gradient(circle_at_bottom_right,rgba(14,165,233,0.24),transparent_52%)]"
+            ? "bg-[radial-gradient(circle_at_top_left,rgba(29,120,93,0.28),transparent_40%),radial-gradient(circle_at_bottom_right,rgba(47,110,235,0.22),transparent_42%)]"
+            : "bg-[radial-gradient(circle_at_top_left,rgba(29,120,93,0.30),transparent_50%),radial-gradient(circle_at_bottom_right,rgba(47,110,235,0.26),transparent_52%)]"
         }`}
       />
       <main className="relative mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 py-10 md:px-8">
@@ -165,8 +165,8 @@ export default function Home() {
                 onClick={addStock}
                 className={`w-full rounded-xl px-3 py-2 text-xs font-semibold transition sm:w-auto ${
                   themeMode === "dark"
-                    ? "border border-zinc-600 bg-zinc-800 text-zinc-100 hover:border-indigo-400 hover:bg-zinc-700"
-                    : "border border-indigo-300 bg-indigo-600 text-white hover:border-indigo-400 hover:bg-indigo-700"
+                    ? "border border-[#1D785D] bg-[#1D785D] text-white hover:border-[#17644E] hover:bg-[#17644E]"
+                    : "border border-[#1D785D]/70 bg-[#1D785D] text-white hover:border-[#17644E] hover:bg-[#17644E]"
                 }`}
               >
                 Add Stock
@@ -264,8 +264,8 @@ export default function Home() {
                 onClick={addPart}
                 className={`w-full rounded-xl px-3 py-2 text-xs font-semibold transition sm:w-auto ${
                   themeMode === "dark"
-                    ? "border border-zinc-600 bg-zinc-800 text-zinc-100 hover:border-indigo-400 hover:bg-zinc-700"
-                    : "border border-indigo-300 bg-indigo-600 text-white hover:border-indigo-400 hover:bg-indigo-700"
+                    ? "border border-[#1D785D] bg-[#1D785D] text-white hover:border-[#17644E] hover:bg-[#17644E]"
+                    : "border border-[#1D785D]/70 bg-[#1D785D] text-white hover:border-[#17644E] hover:bg-[#17644E]"
                 }`}
               >
                 Add Part
