@@ -22,5 +22,147 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.theme-dark {
+  color-scheme: dark;
+}
+
+.theme-light {
+  color-scheme: light;
+  --light-accent: #4f46e5;
+  --light-accent-strong: #4338ca;
+  --light-surface-base: #f3f6fb;
+  --light-surface-elevated: #ffffff;
+  --light-surface-soft: #f8faff;
+  --light-border-strong: #d4deee;
+  --light-border-soft: #e4ebf6;
+  --light-text-strong: #0f172a;
+  --light-text-body: #334155;
+  --light-text-muted: #64748b;
+}
+
+.theme-light .bg-zinc-950,
+.theme-light .bg-zinc-950\/60,
+.theme-light .bg-zinc-950\/70,
+.theme-light .bg-zinc-950\/80 {
+  background-color: var(--light-surface-base) !important;
+}
+
+.theme-light .bg-zinc-900,
+.theme-light .bg-zinc-900\/60,
+.theme-light .bg-zinc-900\/70,
+.theme-light .bg-zinc-900\/80 {
+  background-color: color-mix(in srgb, var(--light-surface-elevated) 92%, #f1f5ff 8%) !important;
+}
+
+.theme-light .border-zinc-800,
+.theme-light .border-zinc-800\/80,
+.theme-light .border-zinc-700,
+.theme-light .border-zinc-700\/70,
+.theme-light .border-zinc-600 {
+  border-color: var(--light-border-strong) !important;
+}
+
+.theme-light .text-zinc-100 {
+  color: var(--light-text-strong) !important;
+}
+
+.theme-light .text-zinc-200,
+.theme-light .text-zinc-300 {
+  color: var(--light-text-body) !important;
+}
+
+.theme-light .text-zinc-400,
+.theme-light .text-zinc-500 {
+  color: var(--light-text-muted) !important;
+}
+
+.theme-light .text-white {
+  color: var(--light-text-strong) !important;
+}
+
+.theme-light .shadow-xl,
+.theme-light .shadow-2xl {
+  box-shadow:
+    0 8px 24px rgba(15, 23, 42, 0.06),
+    0 1px 0 rgba(255, 255, 255, 0.9) inset !important;
+}
+
+.theme-light .backdrop-blur-xl {
+  background-image: linear-gradient(
+    to bottom right,
+    rgba(255, 255, 255, 0.94),
+    rgba(248, 251, 255, 0.92)
+  ) !important;
+}
+
+.theme-light .hover\:border-indigo-400:hover {
+  border-color: var(--light-accent) !important;
+}
+
+.theme-light .text-emerald-300 {
+  color: var(--light-accent) !important;
+}
+
+.theme-light .text-amber-300 {
+  color: var(--light-accent) !important;
+}
+
+.theme-light .text-cyan-300 {
+  color: var(--light-accent) !important;
+}
+
+.theme-light .bg-indigo-500\/10 {
+  background-color: rgba(79, 70, 229, 0.12) !important;
+}
+
+.theme-light .border-indigo-500\/30 {
+  border-color: rgba(79, 70, 229, 0.34) !important;
+}
+
+.theme-light .text-indigo-200 {
+  color: var(--light-accent-strong) !important;
+}
+
+.theme-light .rounded-3xl,
+.theme-light .rounded-2xl {
+  border-radius: 12px !important;
+}
+
+.theme-light .rounded-xl,
+.theme-light .rounded-lg {
+  border-radius: 10px !important;
+}
+
+.theme-light button,
+.theme-light a {
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    box-shadow 200ms ease,
+    transform 200ms ease;
+}
+
+.theme-light button[class*="bg-zinc-900"],
+.theme-light a[class*="bg-zinc-900"] {
+  background-color: var(--light-accent) !important;
+  border-color: var(--light-accent) !important;
+  color: #ffffff !important;
+}
+
+.theme-light button[class*="bg-zinc-900"]:hover,
+.theme-light a[class*="bg-zinc-900"]:hover {
+  background-color: var(--light-accent-strong) !important;
+  border-color: var(--light-accent-strong) !important;
+}
+
+.theme-light .result-panel {
+  background-color: #ffffff !important;
+  border-color: rgba(79, 70, 229, 0.28) !important;
+  box-shadow:
+    0 12px 28px rgba(79, 70, 229, 0.08),
+    0 1px 0 rgba(255, 255, 255, 0.92) inset !important;
 }
